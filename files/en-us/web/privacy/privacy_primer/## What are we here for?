@@ -1,0 +1,37 @@
+## What are we here for?
+
+- the Docs CG charter (https://github.com/w3c-cg/webdocs/blob/main/charter.md) is long, but let's focus on the first item:
+
+
+>  Plan and write new documentation for web platform technologies.
+>
+>    - Make sure reference documentation (“the book of web platform features”) is complete.
+>    - Identify needs for guides, how-tos, and tutorials, and create them.
+
+- historically, Docs CG has not functioned as a vehicle for this, but we would like it to.
+
+- H1 2027:
+  - work out a process for discovering, prioritizing, and executing web docs projects
+  - test the process out on a docs project
+
+## Docs CG process work
+
+"work out a process for discovering, prioritizing, and executing web docs projects"
+
+### Discovering docs projects
+
+- Sources for docs project proposals
+
+  - Browser vendors
+  - Web developers (i.e. end users for docs)
+  - Docs CG members
+  - W3C working groups
+ 
+- Tools for discovering projects
+
+  - Generic surveys such as state of HTML (https://stateofhtml.com/en-US/)
+  - Targeted surveys such as MDN short surveys
+  - Other forms of user research (e.g. interviews)
+  - Issues filed in places such as mdn/content
+  - ...
+
